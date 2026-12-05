@@ -11,7 +11,7 @@
   modules.nixos.useTablet.enable = true;
   modules.nixos.system.useVirtualisation.enable = true; 
   modules.nixos.system.useBluetooth.enable = true; 
-
+  # services.v2raya.enable = true;
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
   hardware.amdgpu.initrd.enable = true;

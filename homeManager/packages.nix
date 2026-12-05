@@ -25,13 +25,13 @@ in
     pwvucontrol       # sound control
     peazip            # gui archive viewer
     qbittorrent
-    mpv
     vlc
     obs-studio
     firefox
-    vesktop 
+    vesktop           # discord fork
     mcomix            # comic reader
-    bruno             # ide for exploring api
+    bruno             # api explorer
+    keepassxc         # password manager
 
     yt-dlp
     krita
