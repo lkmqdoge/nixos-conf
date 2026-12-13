@@ -11,12 +11,12 @@
 
     modules-center = [
     ];
+
     modules-right = [
       "pulseaudio"
       "custom/mem"
       "cpu"
       "backlight"
-      "temperature"
       "battery"
       "tray"
       "clock"
@@ -60,14 +60,6 @@
     clock = {
       tooltip-format = "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>";
       format-alt = "{:%d-%m-%Y}";
-    };
-
-    "custom/weather" = {
-      format = "{} °";
-      tooltip = true;
-      interval = 1800;
-      exec = "wttrbar";
-      return-type = "json";
     };
 
     "custom/power" = {

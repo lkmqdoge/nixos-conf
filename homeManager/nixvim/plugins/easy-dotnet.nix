@@ -3,7 +3,7 @@
     enable = true;
     settings = {
       lsp = { # use roslyn plugin instead
-        enabled = true;
+        enabled = false;
         auto_refresh_codelens = false;
       };
 

@@ -15,9 +15,9 @@ let
 in
 {
   home.packages = with pkgs; [
+    # gui apps
     runDiscordWithProxy
     runDiscordWithProxyDesktop
-    # gui apps
     prismlauncher     # minecraft launcher
     kitty             # terminal emulator
     telegram-desktop  # fuck this app
@@ -27,13 +27,12 @@ in
     qbittorrent
     vlc
     obs-studio
-    firefox
     vesktop           # discord fork
     mcomix            # comic reader
     bruno             # api explorer
     keepassxc         # password manager
+    syncthing
 
-    yt-dlp
     krita
     (writeTextFile {
       name = "krita-thumbnailer";
@@ -49,24 +48,21 @@ in
     onlyoffice-desktopeditors
     pinta # simple image editor
     easyeffects
-    # https://github.com/nix-community/nix-melt
-    nix-melt # A TUI flake.lock viewer
-    # https://github.com/utdemir/nix-tree
-    nix-tree # A TUI to visualize the dependency graph of a nix derivation
 
     glib
     libnotify
     pamixer
     ffmpeg
     awww    # wallpapers
-    wttrbar # show weather 
+  
+    mistral-vibe
 
-    ydotool
-
+    yt-dlp
     grc   # colorizer
     delta # better git pager
     bat   # better cat
 
+    hyprshot
     grim 
     slurp 
     wl-clipboard 

@@ -6,8 +6,8 @@ let
   easy-dotnet = buildDotnetGlobalTool {
     pname = "EasyDotnet";
     executables = [ "dotnet-easydotnet" ]; 
-    version = "3.1.3-alpha.3";
-    nugetHash = "sha256-i9dw3sIHwGPre21cO/KROkoJ+1HwOwgUptQF03D5B8A=";
+    version = "3.4.38";
+    nugetHash = "sha256-kef7DvRo7RFdgvYpmUeQalGk1PCU81nm6JUzqeos45w=";
 
     meta = {
       description = "Easy Dotnet Server is the lightweight C# JSON-RPC server powering the easy-dotnet.nvim Neovim plugin";
@@ -19,9 +19,7 @@ let
 in
 {
   home.packages = mkMerge [
-    (builtins.attrValues {
-      inherit (pkgs)
-
+    (with pkgs; [
       tokei # count your code
       jdk
       protobuf
@@ -29,10 +27,11 @@ in
 
       # nix
       deadnix # finds and remove unused nix code
-      nurl # cli tool to generate Nix fetcher calls from repository URLs
+      nix-melt # A TUI flake.lock viewer
+      nix-tree # A TUI to visualize the dependency graph of a nix derivation
 
       # python
-      uv # project package manager
+      uv
 
       # c/c++/asm
       gcc
@@ -44,15 +43,16 @@ in
       pnpm
       nodejs_24
 
+      # android
+      gradle
+      kotlin
+      android-cli
       android-studio
-      ;
-    })
 
-    # dotnet
-    ([
-      pkgs.dotnet-sdk_10
-      pkgs.netcoredbg
-      pkgs.dotnet-ef
+      # dotnet
+      dotnet-sdk_10
+      netcoredbg
+      dotnet-ef
       easy-dotnet
     ])
   ];

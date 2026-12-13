@@ -1,13 +1,15 @@
 { pkgs, ... }:
 {
   programs.nixvim.colorschemes = {
-    gruvbox-material.enable = true;
+    oxocarbon.enable = true;
   };
 
   programs.nixvim.extraPlugins = with pkgs.vimPlugins; [
-    gruvbox-baby
-    aurora
-    ayu-vim
-    cyberdream-nvim
+    # gruvbox-material
+    # oxocarbon
+    # gruvbox-baby
+    # aurora
+    # ayu-vim
+    # cyberdream-nvim
   ];
 }

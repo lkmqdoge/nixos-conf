@@ -33,7 +33,7 @@
         };
 
         servers = {
-          roslyn_ls.enable = false;
+          roslyn_ls.enable = true;
           just.enable = true;
           cmake.enable = true;
           clangd.enable = true;
@@ -49,6 +49,7 @@
           gopls.enable = true;
           zls.enable = true;
           ts_ls.enable = true;
+          kotlin_language_server.enable = true;
 
           gdscript = {
             enable = true;

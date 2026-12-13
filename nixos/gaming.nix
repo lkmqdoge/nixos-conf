@@ -20,7 +20,7 @@ in
         r2modman 
       ;})
       ([
-        pkgsStable.lutris
+        pkgs.lutris
         pkgs.mangohud
         pkgs.ludusavi
       ])

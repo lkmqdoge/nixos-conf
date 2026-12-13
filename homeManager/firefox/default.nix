@@ -47,7 +47,13 @@
           "browser.urlbar.suggest.addons" = false;
           "browser.urlbar.suggest.pocket" = false;
           "browser.urlbar.suggest.topsites" = false;
-          "browser.toolbars.bookmarks.visibility" = "always";
+          "browser.toolbars.bookmarks.visibility" = "never";
+
+          # nova
+          "browser.aboutaddons.novaThemesPickerEnabled" = false;
+          "browser.newtabpage.activity-stream.nova.enabled" = false;
+          "browser.nova.enabled" = false;
+          "pdfjs.enableNova" = false;
         };
 
         search = {

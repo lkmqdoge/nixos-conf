@@ -22,10 +22,11 @@
     just
     fd # simple and fast alternative to find
     ripgrep
+    file
+    tree
 
     # editor
     neovim
-    vim
 
     # vcs
     git
@@ -41,7 +42,7 @@
     sad    # search and replace, just like sed, but with diff preview
     jq
     jc
-
+  
     procs
     btop
 
@@ -58,7 +59,5 @@
     iperf3 # network performance test
 
     home-manager
-
-    tree
   ];
 }
