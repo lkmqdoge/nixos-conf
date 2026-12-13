@@ -32,8 +32,4 @@
       settings.executable = "godot4-mono";
     };
   };
-
-  programs.nixvim.extraPlugins = with pkgs.vimPlugins; [
-    kotlin-vim
-  ];
 }

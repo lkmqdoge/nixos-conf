@@ -14,7 +14,7 @@
       };
 
       lsp-signature = {
-        enable = true;
+        enable = false;
         settings = {
           hint_prefix = "";
         };
