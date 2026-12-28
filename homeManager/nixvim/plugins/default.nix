@@ -12,7 +12,7 @@
     ./neotree.nix
     ./snacks.nix
     ./snippets.nix
-    ./trouble.nix
+    # ./trouble.nix
   ];
 
   programs.nixvim.plugins = {
@@ -27,9 +27,9 @@
     ts-autotag.enable = true;
     vim-css-color.enable = true;
     nvim-surround.enable = true;
-    godot = {
-      enable = true;
-      settings.executable = "godot4-mono";
-    };
+    # godot = {
+    #   enable = true;
+    #   settings.executable = "godot4-mono";
+    # };
   };
 }

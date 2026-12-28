@@ -21,11 +21,10 @@ in
     prismlauncher     # minecraft launcher
     kitty             # terminal emulator
     telegram-desktop  # fuck this app
-    feh               # image viewer
+    loupe             # image viewer
     pwvucontrol       # sound control
     peazip            # gui archive viewer
     qbittorrent
-    vlc
     obs-studio
     vesktop           # discord fork
     mcomix            # comic reader
@@ -48,6 +47,7 @@ in
     onlyoffice-desktopeditors
     pinta # simple image editor
     easyeffects
+    vlc
 
     glib
     libnotify

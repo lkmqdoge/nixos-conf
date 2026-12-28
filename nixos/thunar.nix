@@ -5,11 +5,11 @@
   programs.thunar.plugins = builtins.attrValues {
     inherit (pkgs) 
 
-    thunar-archive-plugin
     thunar-vcs-plugin;
   };
-  environment.systemPackages = [
-    pkgs.dosfstools
+
+  environment.systemPackages = with pkgs; [
+    dosfstools
   ];
 
   services.gvfs.enable = true;    # Mount, trash, and other functionalities

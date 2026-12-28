@@ -4,7 +4,10 @@
     settings = {
       options = {
         globalstatus = true;
+        section_separators = "";
+        component_separators = "";
       };
+
       # +-------------------------------------------------+
       # | A | B | C                             X | Y | Z |
       # +-------------------------------------------------+

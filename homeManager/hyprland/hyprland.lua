@@ -75,6 +75,12 @@ hl.device({
     sensitivity = -0.500000,
 })
 
+-- hl.window_rule({
+--     match = { class = ".*" },
+--     float = true,
+--     size = "1280 720",
+-- }) 
+
 hl.window_rule({
     match = {
         title = "^(Open File)(.*)$",
@@ -141,10 +147,18 @@ hl.window_rule({
 
 hl.window_rule({
     match = {
-        class = "feh",
+        class = "org.gnome.Loupe",
     },
     float = true,
     size = "1280 720",
+})
+
+hl.window_rule({
+    match = {
+        title = "VLC media player"
+    },
+    float = true,
+    center = true,
 })
 
 hl.window_rule({
@@ -181,10 +195,24 @@ hl.window_rule({
 })
 
 hl.monitor({
+    output = "HDMI-A-1",
+    mode = "1920x1080@75",
+    position = "0x0",
+    scale = 1
+})
+
+hl.monitor({
+    output = "HDMI-A-2",
+    mode = "1280x1024@60",
+    position = "-1280x0",
+    scale = 1
+})
+
+hl.monitor({
     output = "",
     mode = "preferred",
     position = "auto",
-    scale = "1",
+    scale = 1
 })
 
 hl.config({

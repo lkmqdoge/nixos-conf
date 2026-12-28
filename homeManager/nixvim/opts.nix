@@ -2,21 +2,12 @@
   programs.nixvim = {
     diagnostic.settings = {
       signs = true;
-      virtual_text = true;
+      virtual_text = {
+        virtual_text_pos = "eol_right_align";
+        current_line = true;
+      };
       virtual_lines = false;
     };
-
-    extraConfigLua = ''
-      vim.api.nvim_create_autocmd({"FocusGained", "BufEnter", "CursorHold", "CursorHoldI"}, {
-        pattern = '*',
-        command = "if mode() !~ '\v(c|r.?|!|t)' && getcmdwintype() == \'\' | checktime | endif",
-      })
-
-      vim.api.nvim_create_autocmd({'FileChangedShellPost'}, {
-        pattern = '*',
-        command = "echohl WarningMsg | echo 'File changed on disk. Buffer reloaded.' | echohl None",
-      })
-    '';
 
     clipboard = {
       register = "unnamedplus";
@@ -26,8 +17,8 @@
     opts = {
       updatetime = 100; # Faster completion
       autoread = true; # update buffer when file was changed
-      relativenumber = false; # Relative line numbers
-      number = false; # Display the absolute line number of the current line
+      relativenumber = true; # Relative line numbers
+      number = true; # Display the absolute line number of the current line
       hidden = true; # Keep closed buffer open in the background
       mouse = "a"; # Enable mouse control
       mousemodel = "extend"; # Mouse right-click extends the current selection

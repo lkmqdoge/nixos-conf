@@ -15,6 +15,7 @@
     ./kitty.nix
     ./packages.nix
     ./tmux.nix
+    ./xfce.nix
     ./yazi.nix
   ];
 }

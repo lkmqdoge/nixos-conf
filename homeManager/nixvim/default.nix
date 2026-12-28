@@ -1,4 +1,4 @@
-{inputs, ...}: {
+{ inputs, ... }: {
   imports = [
     inputs.nixvim.homeModules.nixvim
     ./colors.nix
@@ -10,5 +10,6 @@
   programs.nixvim = {
     enable = true;
     defaultEditor = true;
+    extraConfigLua = builtins.readFile ./extra.lua;
   };
 }
