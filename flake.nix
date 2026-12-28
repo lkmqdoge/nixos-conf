@@ -26,7 +26,16 @@
     home-manager,
     ...
     }:
+
     {
+
+    templates = {
+      empty = {
+        path = ./templates/empty;
+        description = "empty flake";
+      };
+    };
+
     nixosConfigurations = { # hostnames
       laptop = nixpkgs.lib.nixosSystem {
         specialArgs = {inherit self inputs;};
