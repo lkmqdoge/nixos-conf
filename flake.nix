@@ -30,7 +30,7 @@
     {
 
     templates = {
-      empty = {
+      default = {
         path = ./templates/empty;
         description = "empty flake";
       };
