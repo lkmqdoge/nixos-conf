@@ -3,6 +3,27 @@ hl.on("hyprland.shutdown", function()
     hl.exec_cmd("systemctl --user stop hyprland-session.target")
 end)
 
+-- variables
+hl.env("NIXOS_OZONE_WL", "1");
+hl.env("DISABLE_QT5_COMPAT", "0");
+hl.env("GDK_BACKEND", "wayland");
+hl.env("ANKI_WAYLAND", "1");
+hl.env("DIRENV_LOG_FORMAT", "");
+hl.env("WLR_DRM_NO_ATOMIC", "1");
+hl.env("QT_WAYLAND_DISABLE_WINDOWDECORATION", "1");
+hl.env("QT_QPA_PLATFORM", "wayland");
+hl.env("QT_QPA_PLATFORMTHEME", "gtk3");
+hl.env("QT_STYLE_OVERRIDE", "Fusion");
+hl.env("MOZ_ENABLE_WAYLAND", "1");
+hl.env("WLR_NO_HARDWARE_CURSORS", "1");
+hl.env("XDG_SESSION_TYPE", "wayland");
+hl.env("SDL_VIDEODRIVER", "wayland");
+hl.env("CLUTTER_BACKEND", "wayland");
+hl.env("GTK_THEME", "Gruvbox-Dark");
+hl.env("DOTNET_CLI_TELEMETRY_OPTOUT", "1");
+hl.env("DEFAULT_BROWSER", "${pkgs.firefox}/bin/firefox");
+hl.env("UV_PYTHON_DOWNLOAD", "never");
+
 local mainMod = "SUPER"
 
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("Telegram"))
